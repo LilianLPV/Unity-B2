@@ -1,0 +1,61 @@
+# Ce fichier .gitignore doit être placé à la racine de votre projet Unity
+#
+# Basé sur https://github.com/github/gitignore/blob/main/Unity.gitignore
+#
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+
+# Les MemoryCaptures peuvent devenir très lourdes et contenir des données sensibles
+/[Mm]emoryCaptures/
+
+# Les enregistrements (Recordings) peuvent devenir très lourds
+/[Rr]ecordings/
+
+# Plugins autogénérés par Jetbrains Rider
+/[Aa]ssets/Plugins/Editor/JetBrains*
+
+# Dossier de cache Visual Studio
+.vs/
+
+# Dossier de cache Gradle
+.gradle/
+
+# Fichiers de solution et de projet autogénérés
+ExportedObj/
+.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Fichiers meta générés par Unity3D
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Rapports de crash Unity3D
+sysinfo.txt
+
+# Builds (compilations)
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# Fichier généré par Crashlytics
+crashlytics-build.properties
